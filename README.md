@@ -1,2 +1,2 @@
 # AI-ML-FASTAPI-PROJECTS
-Different FastAPI Projects With Front-end
+ALL Python, its frameworks, cloud projects
