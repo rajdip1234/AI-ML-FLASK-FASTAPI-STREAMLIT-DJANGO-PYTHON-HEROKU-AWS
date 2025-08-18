@@ -1,2 +1,2 @@
-# AI-ML-FASTAPI-PROJECTS
-ALL Python, its frameworks, cloud projects
+
+ALL Python, its frameworks and cloud projects
