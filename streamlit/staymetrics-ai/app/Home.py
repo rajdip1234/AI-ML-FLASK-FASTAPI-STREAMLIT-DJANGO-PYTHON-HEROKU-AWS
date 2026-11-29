@@ -1,9 +1,8 @@
 from pathlib import Path
-import plotly.express as px
 import sys
 import numpy as np
 import pandas as pd
-
+import plotly.express as px
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
