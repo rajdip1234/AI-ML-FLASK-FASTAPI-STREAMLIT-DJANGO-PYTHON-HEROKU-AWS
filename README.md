@@ -1,11 +1,11 @@
 
-ALL Python, its frameworks and cloud projects
+ALL Python frameworks & modules with AI/ML, DevOps and cloud projects
 
 ---
 
 
 ### Technology Stack
-Python | Pandas | NumPy | Streamlit | Plotly | Pytest | Docker | GitHub Actions
+Python | Pandas | NumPy | Plotly | Pytest | | Streamlit | Flask | FastAPI | Django | Docker | GitHub Actions | More
 
 
-Root README.md
+ROOT README.md
