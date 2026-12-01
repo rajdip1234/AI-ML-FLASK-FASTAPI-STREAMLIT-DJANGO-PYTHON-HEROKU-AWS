@@ -1,0 +1,35 @@
+{
+  "project": "Waymo Safety Claim Verification",
+  "claim": "Driverless taxis have about 80% fewer crashes where an airbag goes off.",
+  "data_period": "Through June 2026",
+  "source": "Waymo Safety Impact Data Hub, supplied CSV3 and corrected CSV4 v2",
+  "waymo_count": 80,
+  "waymo_ipmm": 0.2948448927467374,
+  "comparisons": [
+    {
+      "benchmark_method": "Dynamic",
+      "Benchmark IPMM": 1.6153776623520073,
+      "Predicted Benchmark Count": 438.2989706359449,
+      "reduction_pct": 81.74761855271416,
+      "ci_low_pct": 76.60490314862255,
+      "ci_high_pct": 86.01775935387624
+    },
+    {
+      "benchmark_method": "Non-dynamic",
+      "Benchmark IPMM": 1.4573077648713784,
+      "Predicted Benchmark Count": 395.41000728763805,
+      "reduction_pct": 79.76783629003992,
+      "ci_low_pct": 74.06616542382254,
+      "ci_high_pct": 84.5017430739816
+    }
+  ],
+  "csv4_first_pass_audit": {
+    "outcome_filter": "airbag",
+    "waymo_ro_miles_sum": 271329378.55091786,
+    "naive_expected_benchmark_crashes": 417.52569684911475,
+    "naive_dynamic_benchmark_ipmm": 1.5388149233193398,
+    "official_csv3_dynamic_benchmark_ipmm": 1.6153776623520073,
+    "difference_ipmm": -0.07656273903266753,
+    "status": "Not reconciled; this first-pass aggregation is diagnostic only."
+  }
+}
